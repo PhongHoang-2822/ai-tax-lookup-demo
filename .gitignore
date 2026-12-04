@@ -1,0 +1,31 @@
+# Python & môi trường ảo
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Biến môi trường & khóa bí mật (TUYỆT ĐỐI KHÔNG ĐƯA LÊN GIT)
+.env
+.env.local
+
+# Tệp PDF gốc, dữ liệu OCR thô & cache cục bộ (giữ kho mã nguồn gọn nhẹ)
+data/raw/*.pdf
+data/tessdata/
+data/ocr_cache/
+data/proofread_cache/
+data/chroma_db/
+data/feedback.jsonl
+
+# Thư mục bài tập, tài liệu học cá nhân & gói xuất bản cục bộ (giữ repo GitHub gọn gàng)
+Hoc/
+docs/
+.agents/
+release/
+
+# IDE & hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

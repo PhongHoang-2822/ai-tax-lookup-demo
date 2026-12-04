@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.env
+.env.local
+Hoc/
+docs/
+tests/
+data/raw/
+data/tessdata/
+data/ocr_cache/
+data/proofread_cache/
+data/chroma_db/
+data/feedback.jsonl

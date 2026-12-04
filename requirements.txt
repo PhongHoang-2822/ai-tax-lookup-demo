@@ -1,0 +1,20 @@
+# === Xử lý văn bản, PDF & OCR cục bộ ===
+pymupdf>=1.24.0
+pytesseract>=0.3.13
+pillow>=10.4.0
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+
+# === Kho vector NumPy, BM25 & mô hình Gemini ===
+numpy>=1.26.0
+google-genai>=1.0.0
+rank-bm25>=0.2.2
+
+# === Giao diện Web & REST API ===
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+gradio>=5.0.0
+
+# === Kiểm thử tự động ===
+pytest>=8.2.0
+httpx>=0.27.0
